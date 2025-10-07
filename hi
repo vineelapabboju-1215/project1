@@ -1,0 +1,5 @@
+void main{
+    Var first Name ="John";
+     Var last Name ="Doe";
+     printf("Full name is $first Name $last Name");
+}
